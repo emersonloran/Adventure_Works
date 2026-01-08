@@ -1,70 +1,81 @@
-# Execução
+# 🏁 Adventure Works - Race Management
 
-Backend
-- Alterar informações do Pool em server/db/index conforme servidor do psql
-- No diretório server/sql-script contém queries a serem executadas no psql para criação do db e tables contendo também algumas inserções para teste
-- npm install para instalação das dependências
-- npm run start para rodar o servidor
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Material UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)](https://mui.com/)
 
-Frontent
-- Dentro do diretório client rodar o comando npm install para instalação das dependências
-- npm start
+Adventure Works is a full-stack web application designed to manage racing competitions, participants, and performance history. This project demonstrates a robust implementation of CRUD operations, data normalization, and optimized relational queries.
 
-Testar o projeto :)
+## 🚀 Key Features
 
-# Qyon Adventure Works
+* **Participant Management:** Full CRUD operations for competitors ensuring data entry consistency.
+* **Track Administration:** Complete management of racing tracks and competition venues.
+* **Race History Tracking:** Recording and updating competition events for each competitor from end-to-end.
+* **Performance Analytics:**
+    * List of all utilized tracks.
+    * Average racing time per competitor.
+    * Filtering system for participants by race, track, and time.
+* **Optimized Backend:** REST API with normalized PostgreSQL schemas and optimized queries using JOINs and indexes.
 
-Este é um projeto para medir seus conhecimentos práticos em .Net Core.
-Leia atentamente o **README** deste projeto para conseguir realizá-lo.
-Boa sorte! :)
+## 🛠️ Tech Stack
 
-O Projeto `QyonAdventureWorks` é uma `API REST` em `.net core` na linguagem `C#`.
-Ela já está criada para você continuar o desenvolvimento.
-Todo o backend da aplicação deverá ser a `API REST QyonAdventureWorks`.
+* **Frontend:** ReactJS, Material-UI, and Axios for reliable API communication.
+* **Backend:** Node.js and ExpressJS REST API.
+* **Database:** PostgreSQL with normalized schemas.
+* **DevOps:** Integrated frontend/backend synchronization with RESTful routes.
 
-**Para o desenvolvimento, siga os passos a seguir.**
+## 📊 Database Schema (MER)
 
-*   Depois de realizar o clone do projeto em seu local de trabalho, crie uma branch chamada `branch_<seu_nome>`. Todo o desenvolvimento deverá ser feito nesta branch. O `commit` e o `push` deverá ser realizado nesta branch.
-*   Os scripts de banco de dados deverão estar também no projeto em uma pasta chamada `sql_scripts`.
-*   Os `commits` deverão ser realizados nesta branch criada.
-*   Para efetivar sua participação neste projeto o `push` deverá ser realizado na sua branch. Em seguida, abra um `pull request` para a `master`.
+The system is built on a normalized relational database to ensure high performance and data integrity for race history lookups.
 
-*Será um diferencial (não obrigatório) caso trabalhe com containers (Docker / Docker-Compose) e front-end em React.*
+![Database MER](MER.png)
 
-**Para rodar ou realizar o build no projeto pré-criado, siga as opções a seguir:**
+## ⚙️ Getting Started
 
-**No Visual Studio Code:**
-*  Para `Build`: executar a tarefa (task) `build`
-*  Para executar em modo `Debug`: somente pressionar `F5`
-*  Para executar sem ser modo `Debug`: executar o projeto `QyonAdventureWorks.Api.csproj` com  `dotnet run`
+### Prerequisites
 
-Após executar o projeto `QyonAdventureWorks.Api`, certificar que ele está rodando indo no browser e executando `http://localhost:8080/index.html`.
+* **Node.js** (v14 or higher)
+* **PostgreSQL** instance
 
----
+### Installation & Setup
 
-**O Projeto**
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/emersonloran/Adventure_Works.git
+   cd adventure-works
+   ```
 
-O `QyonAdventureWorks` é um sistema de controle de competições de corrida. Ele armazena o registro de competidores e o histórico de corridas (em cada pista) que cada competidor participou.
-Abaixo, você pode visualizar o MER das tabelas para o banco de dados.
+2. **Backend Configuration**
+  - Navigate to the server directory:
+    ```bash
+    cd server
+    ```
+  - Install dependencies:
+    ```bash
+    npm install
+    ```
+  - Update your DB connection in **server/db/index.js**.
+  - Execute the SQL scripts found in **server/sql-script/** to create tables and seed initial data.
+  - Run the server:
+    ```bash
+    npm run start
+    ```
 
-![](MER.png)
+3. **Frontend Configuration**
+  - Navigate to the client folder:
+    ```bash
+    cd client
+    ```
+  - Install dependencies:
+    ```bash
+    npm install
+    ```
+  - Start the application:
+    ```bash
+    npm start
+    ```  
+The application will be available at http://localhost:3000.    
 
-Abaixo temos os requisitos funcionais solicitados pela equipe de négócio:
-
-* [ ]  Deverá conter o cadastro completo (CRUD) dos competidores.
-* [ ]  Deverá conter o cadastro completo (CRUD) das pistas.
-* [ ]  Deverá conter o cadastro (inclusão e alteração) do histórico de corrida para os competidores.
-* [ ]  O sistema deverá conter a listagem de quais pistas já foram utilizadas.
-* [ ]  O sistema deverá conter a listagem dos competidores com o *tempo médio* gasto nas corridas.
-* [ ]  O sistema deverá conter a listagem dos competidores que *não* fizeram nenhuma corrida.
-
-Abaixo temos os requisitos não funcionais que decidimos em nossa equipe de tecnologia:
-
-* [ ] O back-end deverá ser via `REST API` em `.net core` utilizando o projeto `QyonAdventureWorks` já pré criado.
-* [ ] O front-end deverá ser em `MVC` ou `React`
-* [ ] O banco de dados deverá ser em `PostgreSQL`
-
-
----
-
-Lhe desejamos um bom projeto! :D
+📝 License  
+This project is licensed under the MIT License.
